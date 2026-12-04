@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Briefcase, Building2, Calendar, MapPin, Check, Download, GraduationCap } from 'lucide-react';
+import { Building2, Calendar, MapPin, Check, Download, GraduationCap } from 'lucide-react';
 
 const experiences = [
   {
@@ -9,29 +9,31 @@ const experiences = [
     location: 'Remote',
     period: 'September 2024 – Present',
     description:
-      'Developed and maintained a React-based Cyber Threat Intelligence (CTI) platform built upon OpenCTI, providing analysts with search, investigation, visualization, and enrichment capabilities for STIX 2.1 threat intelligence data.',
+      'Develop and maintain a React-based Cyber Threat Intelligence (CTI) platform built on OpenCTI, enabling security analysts to search, investigate, visualize, and enrich STIX 2.1 threat intelligence data.',
     achievements: [
-      'Developed and maintained a React-based Cyber Threat Intelligence (CTI) platform built upon OpenCTI, providing analysts with search, investigation, visualization, and enrichment capabilities for STIX 2.1 threat intelligence data.',
-      'Created an interactive STIX graph explorer using React and D3.js, supporting multi-hop relationship exploration, node expansion, and interactive force-directed graphs.',
-      'Implemented IP, domain, URL, and hash search workflows, with STIX object resolution, data transformation, aggregation, and custom graph traversal handled by Fast API.',
-      'Implemented multi-hop BFS traversal, deduplication, and graph-size limiting in the backend to efficiently traverse and return related STIX entities.',
-      'Built reusable React + Material UI components, dashboards, filters, charts, and server-side pagination/filtering for large IOC and report datasets using React Query.',
-      'Collaborated in Agile sprints with rapid iteration cycles, utilizing Git’s feature-branch workflow in a cross-functional team setting.',
+      'Develop and maintain a React-based Cyber Threat Intelligence (CTI) platform built on OpenCTI, enabling security analysts to search, investigate, visualize, and enrich STIX 2.1 threat intelligence data.',
+      'Develop an interactive STIX graph explorer using React.js and D3.js, supporting multi-hop relationship exploration, node expansion, and interactive force-directed graph visualizations.',
+      'Implement IP address, domain, URL, and file hash search workflows with STIX object resolution, data transformation, aggregation, and graph traversal through FastAPI backend services.',
+      'Implement multi-hop Breadth-First Search (BFS) traversal, entity deduplication, and graph-size limiting to support efficient retrieval of related STIX entities.',
+      'Build reusable React and Material UI components for dashboards, interactive filters, charts, and data-driven interfaces.',
+      'Implement server-side pagination and filtering for large Indicator of Compromise (IOC) and threat intelligence report datasets using React Query.',
+      'Integrate REST APIs and manage asynchronous application data to deliver responsive and maintainable user interfaces.',
+      'Collaborate with cross-functional teams in Agile development sprints, following Git feature-branch workflows and iterative development practices.',
     ],
-    tech: ['React', 'D3.js', 'Fast API', 'STIX 2.1', 'OpenCTI', 'Material UI', 'React Query', 'Git'],
+    tech: ['React.js', 'D3.js', 'FastAPI', 'STIX 2.1', 'OpenCTI', 'Material UI', 'React Query', 'Git'],
   },
   {
     type: 'education',
-    role: 'B. Tech in Computer Science & Engineering',
+    role: 'Bachelor of Technology (B.Tech) – Computer Science and Engineering',
     company: 'Siliguri Institute of Technology',
     location: 'West Bengal, India',
     period: '2020 – 2024',
     description:
       'Siliguri Institute of Technology, West Bengal | CGPA: 8.73 / 10',
     achievements: [
-      'Graduated with CGPA: 8.73 / 10 in Computer Science & Engineering.',
-      'Solved over 300 Data Structures & Algorithms problems across LeetCode and GFG.',
-      'Built full-stack fitness application Gym Buddy using React (Vite) and Node.js REST API with PostgreSQL database (Supabase).',
+      'Graduated with CGPA: 8.73 / 10 in Computer Science and Engineering.',
+      'Solved 300+ Data Structures and Algorithms problems across LeetCode and GeeksforGeeks.',
+      'Built full-stack workout planning and tracking application Gym Buddy using React.js, Vite, Node.js, Express.js, PostgreSQL, and Supabase.',
     ],
     tech: ['Core Java', 'JavaScript (ES6+)', 'SQL', 'Data Structures & Algorithms', 'DBMS', 'OOP'],
   },

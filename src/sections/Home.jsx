@@ -76,7 +76,7 @@ const Home = () => {
               transition={{ duration: 0.7, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
               className="text-[#A1A1AA] text-base sm:text-lg max-w-xl font-normal leading-relaxed"
             >
-              Frontend Developer with nearly 2 years of experience developing modern web applications using React.js, JavaScript, and contemporary frontend technologies.
+              Frontend Software Engineer with nearly 2 years of professional experience developing modern, scalable web applications using React.js, JavaScript (ES6+), and contemporary frontend technologies.
             </motion.p>
 
             {/* CTAs */}

@@ -10,7 +10,7 @@ const skillCategories = [
     description:
       'Developing modern, responsive web applications using React.js, JavaScript, and contemporary frontend styling.',
     skills: [
-      { name: 'React', role: 'Core Framework' },
+      { name: 'React.js', role: 'Core Framework' },
       { name: 'JavaScript (ES6+)', role: 'Programming Language' },
       { name: 'Tailwind CSS', role: 'Utility Styling' },
       { name: 'HTML5 & CSS3', role: 'Semantic Standards' },
@@ -26,13 +26,13 @@ const skillCategories = [
     icon: Terminal,
     accent: '#60A5FA',
     description:
-      'Designing reusable component architectures, managing complex application state, and building user-focused solutions.',
+      'Designing component-based architectures, building reusable UI systems, and developing responsive, data-intensive interfaces.',
     skills: [
-      { name: 'Component Design', role: 'System Architecture' },
+      { name: 'Component-Based Architecture', role: 'System Architecture' },
       { name: 'Reusable Components', role: 'Modular Library' },
       { name: 'Frontend Architecture', role: 'Scalable Patterns' },
-      { name: 'API Integration', role: 'REST & GraphQL' },
-      { name: 'Responsive Design', role: 'Cross-Device Layouts' },
+      { name: 'API Integration', role: 'REST & Asynchronous Data' },
+      { name: 'Responsive Web Design', role: 'Cross-Device Layouts' },
       { name: 'Interactive Visualizations', role: 'D3.js & SVG' },
     ],
   },
@@ -42,14 +42,15 @@ const skillCategories = [
     icon: Database,
     accent: '#A78BFA',
     description:
-      'Integrating RESTful and GraphQL endpoints, handling data pipelines, and structuring relational database queries.',
+      'Building Node.js and Express.js services, integrating REST APIs, and structuring relational and document databases.',
     skills: [
       { name: 'Node.js', role: 'Runtime Environment' },
-      { name: 'REST APIs', role: 'API Integration' },
-      { name: 'GraphQL', role: 'Data Fetching' },
+      { name: 'Express.js', role: 'Backend Framework' },
+      { name: 'REST APIs', role: 'API Design & Integration' },
       { name: 'PostgreSQL', role: 'Relational Database' },
       { name: 'MySQL', role: 'Relational Database' },
-      { name: 'Fast API', role: 'Traversal & Graph Search' },
+      { name: 'MongoDB', role: 'Document Database' },
+      { name: 'FastAPI', role: 'Traversal & Graph Search' },
     ],
   },
   {
@@ -58,7 +59,7 @@ const skillCategories = [
     icon: Cpu,
     accent: '#60A5FA',
     description:
-      'Computer science fundamentals, engineering tools, containerization, and modern AI-assisted development workflows.',
+      'Computer science fundamentals, engineering tools, and modern AI-assisted coding and debugging workflows.',
     skills: [
       { name: 'Git & GitHub', role: 'Feature-Branch Workflow' },
       { name: 'Data Structures & Algorithms', role: '300+ Solved' },
@@ -66,8 +67,8 @@ const skillCategories = [
       { name: 'Postman', role: 'API Testing & Workflows' },
       { name: 'Docker', role: 'Containerization' },
       { name: 'VS Code & Antigravity', role: 'Developer Tooling' },
-      { name: 'Debugging', role: 'Root-Cause Analysis' },
-      { name: 'Claude (AI Development)', role: 'AI-Assisted Workflows' },
+      { name: 'Claude Code & OpenAI Codex', role: 'AI-Assisted Coding' },
+      { name: 'AI-Assisted Debugging', role: 'Development & Root-Cause' },
     ],
   },
 ];
@@ -76,7 +77,7 @@ const Skills = () => {
   return (
     <section id="skills" className="relative py-28 sm:py-36 z-10">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
-        
+
         {/* Section Header */}
         <div className="border-t border-white/[0.12] pt-12 pb-16">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
@@ -109,7 +110,7 @@ const Skills = () => {
                 className="p-7 sm:p-9 rounded-2xl border border-white/[0.1] bg-[#101016]/80 hover:border-white/20 transition-all duration-300 flex flex-col justify-between"
               >
                 <div className="space-y-4">
-                  
+
                   {/* Category Header */}
                   <div className="flex items-center justify-between border-b border-white/[0.08] pb-4">
                     <div className="flex items-center gap-3">

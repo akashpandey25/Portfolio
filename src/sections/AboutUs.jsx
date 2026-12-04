@@ -51,11 +51,11 @@ const AboutUs = () => {
             {/* Primary Biography Statement */}
             <div className="space-y-6">
               <p className="font-display text-xl sm:text-2xl text-white font-medium leading-relaxed">
-                Frontend Developer with nearly 2 years of experience developing modern web applications using React.js, JavaScript, and contemporary frontend technologies.
+                Frontend Software Engineer with nearly 2 years of professional experience developing modern, scalable web applications using React.js, JavaScript (ES6+), and contemporary frontend technologies.
               </p>
 
               <p className="text-[#A1A1AA] text-base leading-relaxed">
-                At <span className="text-white font-medium">Genetic Web Technologies Pvt. Ltd.</span>, I develop and maintain a React-based Cyber Threat Intelligence (CTI) platform built upon OpenCTI, providing analysts with search, investigation, visualization, and enrichment capabilities for STIX 2.1 threat intelligence data. Focused on writing maintainable code, delivering responsive interfaces, and developing scalable, user-focused solutions in Agile teams.
+                At <span className="text-white font-medium">Genetic Web Technologies Pvt. Ltd.</span>, I contribute to a Cyber Threat Intelligence (CTI) platform built on OpenCTI, working with STIX 2.1 data, graph exploration, and relationship visualization using React and D3.js—paired with full-stack experience in Node.js, Express.js, and PostgreSQL. Focused on writing maintainable code, developing responsive interfaces, and delivering reliable software in Agile environments.
               </p>
             </div>
 
@@ -73,7 +73,7 @@ const AboutUs = () => {
                 </div>
                 <div>
                   <h4 className="text-base font-bold text-white font-display">
-                    B. Tech in Computer Science & Engineering
+                    Bachelor of Technology (B.Tech) – Computer Science and Engineering
                   </h4>
                   <p className="text-xs text-[#A1A1AA] mt-1">
                     Siliguri Institute of Technology, West Bengal
